@@ -64,7 +64,7 @@ etl-weather/
 ### 1. Clone e instale as dependências
 
 ```bash
-git clone https://github.com/cvlhmth/etl-weather
+git clone https://github.com/mathmadrid/etl-weather
 cd etl-weather
 
 python -m venv .venv
